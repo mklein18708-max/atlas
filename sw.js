@@ -1,6 +1,6 @@
-// Service Worker von Atlas, automatisch erzeugt (scripts/service-worker.mjs). Stand: atlas-72650332f421
-const VERSION = "atlas-72650332f421";
-const DATEIEN = ["./","apple-touch-icon.png","assets/heute-extras-ZQvQoXc7.js","assets/index-BzKc9pZv.css","assets/index-WFmLBn74.js","assets/karteikarten-Cs7ce1dS.js","assets/lernen-DuBE1s3E.js","assets/lernzettel-Chl-uoOB.js","assets/minime-nLh8YmND.js","assets/planen-Bp0UW6IC.js","assets/suche-C6VfL4_7.js","assets/welt-B3OYxkn7.js","icon-192.png","icon-512.png","icon-maskable-512.png","icon.svg","index.html","manifest.webmanifest"];
+// Service Worker von Atlas, automatisch erzeugt (scripts/service-worker.mjs). Stand: atlas-ff01eb257c21
+const VERSION = "atlas-ff01eb257c21";
+const DATEIEN = ["./","apple-touch-icon.png","assets/heute-extras-BlnQB9Iv.css","assets/heute-extras-BroEJ77S.js","assets/index-B6Z6Qcmt.js","assets/index-Cs4i1a9a.css","assets/karteikarten-Bw8jnN9f.js","assets/lernen-Dv-FXTJF.css","assets/lernen-tGLlpM3L.js","assets/lernzettel-D3GvJp8P.js","assets/minime-DG-JTD70.js","assets/planen-wSZegFVY.js","assets/suche-BHW446JL.js","assets/vision-BedcVHK9.css","assets/vision-CoxtRdf0.js","assets/welt-CeDZ2IEy.js","icon-192.png","icon-512.png","icon-maskable-512.png","icon.svg","index.html","manifest.webmanifest"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(DATEIEN.map((d) => new Request(d, { cache: 'reload' })))));
 });
