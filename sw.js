@@ -1,6 +1,6 @@
-// Service Worker von Atlas, automatisch erzeugt (scripts/service-worker.mjs). Stand: atlas-318d83178c99
-const VERSION = "atlas-318d83178c99";
-const DATEIEN = ["./","apple-touch-icon.png","assets/index-CHBkF8mh.js","assets/index-Dr47CCq4.css","assets/karteikarten-maujFw3k.js","assets/lernen-rjOlodR_.js","assets/lernzettel-BpiveyaB.js","assets/minime-CIhH8RHa.js","assets/planen-DQy_pSzp.js","assets/suche-CYxIHwHR.js","icon-192.png","icon-512.png","icon-maskable-512.png","icon.svg","index.html","manifest.webmanifest"];
+// Service Worker von Atlas, automatisch erzeugt (scripts/service-worker.mjs). Stand: atlas-0967e381405d
+const VERSION = "atlas-0967e381405d";
+const DATEIEN = ["./","apple-touch-icon.png","assets/index-CrkBuw_V.css","assets/index-Rodu2Jt8.js","assets/karteikarten-4f8YVVgq.js","assets/lernen-e7gVyaF7.js","assets/lernzettel-BrbemtKr.js","assets/minime-KzzCxdpe.js","assets/planen-y9QGGGrO.js","assets/suche-DuOjtsre.js","icon-192.png","icon-512.png","icon-maskable-512.png","icon.svg","index.html","manifest.webmanifest"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(DATEIEN.map((d) => new Request(d, { cache: 'reload' })))));
 });
